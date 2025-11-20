@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 背景アニメーション要素 -->
+    <div class="background-animation">
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+        <div class="floating-shape shape-3"></div>
+        <div class="floating-shape shape-4"></div>
+        <div class="floating-shape shape-5"></div>
+    </div>
+
+    <!-- ナビゲーション -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">Portfolio</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#works" class="nav-link">Works</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-controls">
+                <label class="theme-toggle">
+                    <input type="checkbox" id="theme-toggle" aria-label="Toggle theme">
+                    <span class="toggle-slider">
+                        <span class="toggle-icon sun-icon">☀️</span>
+                        <span class="toggle-icon moon-icon">🌙</span>
+                    </span>
+                </label>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ヒーローセクション -->
+    <section id="home" class="hero">
+        <!-- リアルタイム時計 -->
+        <div class="realtime-clock">
+            <div class="clock-container">
+                <div class="clock-label">JST</div>
+                <div class="clock-time">
+                    <span class="time-hours">00</span>
+                    <span class="time-separator">:</span>
+                    <span class="time-minutes">00</span>
+                    <span class="time-separator">:</span>
+                    <span class="time-seconds">00</span>
+                </div>
+                <div class="clock-date">
+                    <span class="date-year">2024</span>
+                    <span class="date-separator">/</span>
+                    <span class="date-month">01</span>
+                    <span class="date-separator">/</span>
+                    <span class="date-day">01</span>
+                    <span class="date-weekday">MON</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="title-line">Welcome to</span>
+                    <span class="title-line highlight">Modern Design</span>
+                </h1>
+                <p class="hero-subtitle">クリエイティブなソリューションを提供します</p>
+                <button class="cta-button">
+                    <span>Get Started</span>
+                    <div class="button-shine"></div>
+                </button>
+            </div>
+            <div class="hero-visual">
+                <div class="animated-box box-1"></div>
+                <div class="animated-box box-2"></div>
+                <div class="animated-box box-3"></div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Aboutセクション -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">01</span>
+                <span class="title-text">About</span>
+            </h2>
+            <div class="about-content">
+                <div class="about-card">
+                    <div class="card-icon">
+                        <div class="icon-circle"></div>
+                    </div>
+                    <h3>デザイン</h3>
+                    <p>モダンで洗練されたデザインを心がけています。ユーザー体験を最優先に考えた設計を行います。</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">
+                        <div class="icon-circle"></div>
+                    </div>
+                    <h3>開発</h3>
+                    <p>最新の技術を活用し、パフォーマンスと使いやすさを両立した開発を実現します。</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">
+                        <div class="icon-circle"></div>
+                    </div>
+                    <h3>イノベーション</h3>
+                    <p>常に新しいアイデアを追求し、革新的なソリューションを提供します。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Worksセクション -->
+    <section id="works" class="works">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">02</span>
+                <span class="title-text">Works</span>
+            </h2>
+            <div class="works-grid">
+                <div class="work-card">
+                    <div class="work-image">
+                        <div class="work-overlay">
+                            <span class="work-link">View Project →</span>
+                        </div>
+                    </div>
+                    <div class="work-info">
+                        <h3>Project Alpha</h3>
+                        <p>Web Design</p>
+                    </div>
+                </div>
+                <div class="work-card">
+                    <div class="work-image">
+                        <div class="work-overlay">
+                            <span class="work-link">View Project →</span>
+                        </div>
+                    </div>
+                    <div class="work-info">
+                        <h3>Project Beta</h3>
+                        <p>Branding</p>
+                    </div>
+                </div>
+                <div class="work-card">
+                    <div class="work-image">
+                        <div class="work-overlay">
+                            <span class="work-link">View Project →</span>
+                        </div>
+                    </div>
+                    <div class="work-info">
+                        <h3>Project Gamma</h3>
+                        <p>Development</p>
+                    </div>
+                </div>
+                <div class="work-card">
+                    <div class="work-image">
+                        <div class="work-overlay">
+                            <span class="work-link">View Project →</span>
+                        </div>
+                    </div>
+                    <div class="work-info">
+                        <h3>Project Delta</h3>
+                        <p>UI/UX Design</p>
+                    </div>
+                </div>
+                <!-- おえかき機能 -->
+                <div class="work-card drawing-card">
+                    <div class="drawing-container">
+                        <div class="drawing-header">
+                            <h3>おえかき</h3>
+                            <div class="drawing-controls">
+                                <button class="drawing-btn" id="clear-btn" title="クリア">
+                                    <span>🗑️</span>
+                                </button>
+                                <button class="drawing-btn" id="save-btn" title="保存">
+                                    <span>💾</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="drawing-toolbar">
+                            <label class="toolbar-item">
+                                <span>線の太さ:</span>
+                                <input type="range" id="brush-size" min="1" max="20" value="5">
+                                <span id="brush-size-value">5</span>
+                            </label>
+                            <label class="toolbar-item">
+                                <span>色:</span>
+                                <input type="color" id="brush-color" value="#9b7ed9">
+                            </label>
+                        </div>
+                        <canvas id="drawing-canvas"></canvas>
+                    </div>
+                    <div class="work-info">
+                        <h3>Drawing Canvas</h3>
+                        <p>Canvas API</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ランダムおみくじセクション -->
+    <section id="omikuji" class="omikuji">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">03</span>
+                <span class="title-text">EDM Random Pick</span>
+            </h2>
+            <div class="omikuji-content">
+                <div class="omikuji-card">
+                    <div class="omikuji-result" id="omikuji-result">
+                        <div class="result-placeholder">
+                            <div class="placeholder-icon">🎵</div>
+                            <p>ボタンをクリックして<br>EDMヒット曲を抽選！</p>
+                        </div>
+                    </div>
+                    <button class="omikuji-button" id="omikuji-button">
+                        <span>抽選する</span>
+                        <div class="button-shine"></div>
+                    </button>
+                </div>
+                <div class="omikuji-card">
+                    <div class="omikuji-result" id="iidx-result">
+                        <div class="result-placeholder">
+                            <div class="placeholder-icon">🎮</div>
+                            <p>ボタンをクリックして<br>beatmaniaIIDX曲を抽選！</p>
+                        </div>
+                    </div>
+                    <button class="omikuji-button" id="iidx-button">
+                        <span>抽選する</span>
+                        <div class="button-shine"></div>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 会社情報セクション -->
+    <section id="company" class="company">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">04</span>
+                <span class="title-text">Company Info</span>
+            </h2>
+            <div class="company-tabs">
+                <div class="tab-buttons">
+                    <button class="tab-button active" data-tab="info">会社情報</button>
+                    <button class="tab-button" data-tab="map">地図</button>
+                </div>
+                <div class="tab-content">
+                    <div class="tab-pane active" id="tab-info">
+                        <div class="company-info">
+                            <div class="info-item">
+                                <div class="info-icon">🏢</div>
+                                <div class="info-details">
+                                    <h3>会社名</h3>
+                                    <p>株式会社モダンデザイン</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-icon">📍</div>
+                                <div class="info-details">
+                                    <h3>住所</h3>
+                                    <p>〒100-0001<br>東京都千代田区千代田1-1-1<br>モダンビル 5F</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-icon">📞</div>
+                                <div class="info-details">
+                                    <h3>電話番号</h3>
+                                    <p>03-1234-5678</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-icon">✉️</div>
+                                <div class="info-details">
+                                    <h3>メールアドレス</h3>
+                                    <p>info@moderndesign.co.jp</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-icon">🕐</div>
+                                <div class="info-details">
+                                    <h3>営業時間</h3>
+                                    <p>平日: 9:00 - 18:00<br>土日祝: 休業</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane" id="tab-map">
+                        <div class="map-container">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3240.827853398523!2d139.7649363152585!3d35.68123628019435!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188bf4cd13b9e1%3A0xb14f0a3698a0696a!2z5p2x5Lqs6aeF!5e0!3m2!1sja!2sjp!4v1234567890123!5m2!1sja!2sjp"
+                                width="100%" 
+                                height="500" 
+                                style="border:0; border-radius: 20px;" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contactセクション -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">05</span>
+                <span class="title-text">Contact</span>
+            </h2>
+            <div class="contact-content">
+                <div class="contact-form-wrapper">
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" required>
+                            <label for="name">Name</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" required>
+                            <label for="email">Email</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" required></textarea>
+                            <label for="message">Message</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <button type="submit" class="submit-button">
+                            <span>Send Message</span>
+                            <div class="button-shine"></div>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Modern Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
